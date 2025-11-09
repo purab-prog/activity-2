@@ -1,0 +1,35 @@
+print("welcome to the world of programing")
+print(5)
+print("hello python \n" )
+print("hello ",5)
+print("welcome to ",end="*")
+
+# First Code
+
+x = 5
+
+y = "John"
+
+print(x)
+
+print(y)
+
+codingal = "codingal"
+
+print(codingal)
+
+# User Input
+
+name = input("enter your name: ")
+
+print("\nHello", name, "\nwelcome to codingal")
+
+# Second Code
+
+import keyword
+
+# print all the Python keywords
+
+print("Python keywords are...\n")
+
+print(keyword.kwlist)
